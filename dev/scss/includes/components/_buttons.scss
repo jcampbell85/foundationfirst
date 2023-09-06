@@ -1,0 +1,22 @@
+.btn-main,
+.btn.btn-default.frm_button_submit{
+  display: inline-block;
+  text-align: center;
+  border: none;
+  border-radius: 26px;
+  padding: 14px 32px;
+  font-family: $font-family-alt;
+  font-weight: $font-weight-bold;
+  $font-size: $font-size-normal;
+  color: #000;
+  background-color: $color-primary;
+  text-decoration: none;
+  box-shadow: $box-shadow;
+
+  &:hover,
+  &:focus{
+    text-decoration: none;
+    color: #000;
+    background-color: $color-secondary;
+  }
+}
