@@ -1,4 +1,99 @@
+  <footer id="footer">
+    <?php
+      $show_links = get_field('show_footer_contact_links');
+      if($show_links): ?>
+        <?php if(have_rows('footer_contact_links', 'option')): ?>
+          <div class="footer-contact-links">
+            <div class="container-fluid">
+              <?php the_field('footer_contact_links_intro', 'option'); ?>
+              <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 same-height">
+                <?php while(have_rows('footer_contact_links', 'option')): the_row(); ?>
+                  <div class="col">
+                    <div class="p-3">
+                      <?php
+                        $contact_link_bg = get_sub_field('contact_link_background_image');
+                        $contact_link_bg_style = '';
+                        if($contact_link_bg){
+                          $contact_link_bg_style = 'background-image:url(' . esc_url($contact_link_bg['url']) . ');';
+                        }
+                        $contact_link_icon = get_sub_field('contact_link_icon');
 
+                        $contact_link_title = get_sub_field('contact_link_title');
+                        $contact_location = urlencode($contact_link_title);
+                        $contact_link = add_query_arg('location', $contact_location, home_url('contact'));
+                      ?>
+                      <a href="<?php echo esc_url($contact_link); ?>" class="contact-location" style="<?php echo $contact_link_bg_style; ?>">
+                        <?php if($contact_link_icon): ?>
+                          <img src="<?php echo esc_url($contact_link_icon['url']); ?>" alt="<?php echo esc_attr($contact_link_icon['alt']); ?>" />
+                        <?php endif; ?>
+                        <h3><?php echo esc_html($contact_link_title); ?></h3>
+                        <p><?php the_sub_field('contact_link_description'); ?></p>
+                      </a>
+                    </div>
+                  </div>
+                <?php endwhile; ?>
+              </div>
+            </div>
+          </div>
+        <?php endif; ?>
+    <?php endif; ?>
+
+    <?php
+      $newsletter_signup_bg = get_field('newsletter_signup_form_background', 'option');
+      $newsletter_signup_bg_style = '';
+      if($newsletter_signup_bg){
+        $newsletter_signup_bg_style = 'background-image:url(' . esc_url($newsletter_signup_bg['url']) . ');';
+      }
+    ?>
+    <div class="newsletter-nav<?php if($show_links){ echo ' pt-220'; } ?>" style="<?php echo $newsletter_signup_bg_style; ?>">
+      <div class="container-fluid">
+        <div class="newsletter-form">
+          <?php the_field('newsletter_signup_intro', 'option'); ?>
+          <?php echo do_shortcode(get_field('newsletter_signup_form_shortcode', 'option')); ?>
+        </div>
+
+        <div style="height:40px;"></div>
+
+        <?php
+          $footer_nav_args = array(
+            'theme_location' => 'footer-nav',
+            'menu' => '',
+            'container' => '',
+            'container_id' => '',
+            'container_class' => '',
+            'menu_id' => '',
+            'menu_class' => 'navbar-nav',
+            'echo' => true,
+            'fallback_cb' => 'ffv_footer_fallback_menu',
+            'items_wrap' => '<ul id="%1$s" class="%2$s">%3$s</ul>',
+            'depth' => 1,
+            'walker' => new bootstrap_5_wp_nav_menu_walker()
+          );
+          wp_nav_menu($footer_nav_args);
+        ?>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container-fluid">
+        <div class="copyright-social">
+          <div class="row">
+            <div class="col-md-4 col-lg-3 order-md-3">
+              <div class="social justify-content-center justify-content-md-end">
+                <?php get_template_part('partials/social_links'); ?>
+              </div>
+            </div>
+            <div class="col-md-4 order-md-1 text-center text-md-start">
+              <p>@<?php echo date('Y'); ?> <?php echo esc_html(bloginfo('name')); ?></p>
+              <?php the_field('extra_footer_links', 'option'); ?>
+            </div>
+            <div class="col-md-4 order-md-2 text-center">
+              <p>website created by <a href="https://childressagency.com" target="_blank">Childress Agency</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
 
   <?php get_template_part('partials/sprites.svg'); ?>
   <?php wp_footer(); ?>
