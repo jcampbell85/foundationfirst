@@ -1,0 +1,71 @@
+#hero-slider .swiper-slide {
+  position: relative;
+  z-index: 1;
+}
+#hero-slider .swiper-slide > * {
+  position: relative;
+  z-index: 5;
+}
+#hero-slider .swiper-slide:after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  width: 100%;
+}
+
+#hero-slider .swiper-slide:after {
+  background: rgb(9, 52, 78);
+  background: -moz-linear-gradient(left, rgb(9, 52, 78) 0%, rgb(12, 71, 106) 36%, rgba(17, 104, 155, 0.3) 100%);
+  background: -webkit-gradient(left top, right top, color-stop(0%, rgb(9, 52, 78)), color-stop(36%, rgb(12, 71, 106)), color-stop(100%, rgba(17, 104, 155, 0.3)));
+  background: -webkit-linear-gradient(left, rgb(9, 52, 78) 0%, rgb(12, 71, 106) 36%, rgba(17, 104, 155, 0.3) 100%);
+  background: -o-linear-gradient(left, rgb(9, 52, 78) 0%, rgb(12, 71, 106) 36%, rgba(17, 104, 155, 0.3) 100%);
+  background: -ms-linear-gradient(left, rgb(9, 52, 78) 0%, rgb(12, 71, 106) 36%, rgba(17, 104, 155, 0.3) 100%);
+  background: linear-gradient(to right, rgb(9, 52, 78) 0%, rgb(12, 71, 106) 36%, rgba(17, 104, 155, 0.3) 100%);
+  filter: progid:DXImageTransform.Microsoft.gradient( startColorstr="#09344e", endColorstr="#11689b", GradientType=1 );
+}
+
+#hero-slider .swiper-slide {
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: right center;
+  height: auto;
+}
+.hero-slide-content {
+  padding: 125px 15px 125px 15px;
+  color: #fff;
+}
+
+.hero-slide-caption {
+  font-size: 1.5556rem;
+}
+
+.hero-slider-pager.swiper-pagination-bullets {
+  top: 90px;
+  bottom: auto;
+  text-align: left;
+  padding-left: 15px;
+  display: flex;
+  align-items: center;
+}
+.hero-slider-pager.swiper-pagination-bullets .swiper-pagination-bullet {
+  height: 16px;
+  width: 16px;
+  background-color: #fff;
+  opacity: 0.25;
+  transition: all 0.2s ease;
+}
+.hero-slider-pager.swiper-pagination-bullets .swiper-pagination-bullet-active {
+  opacity: 1;
+  background-color: #F89939;
+}
+
+@media (min-width: 1400px) {
+  .hero-slide-content {
+    padding-left: calc((100vw - 1400px) / 2 + 15px);
+  }
+  .hero-slider-pager.swiper-pagination-bullets {
+    padding-left: calc((100vw - 1400px) / 2 + 15px);
+  }
+}

@@ -19,24 +19,27 @@
               <div class="col-lg-6">
                 <div class="hero-slide-content">
                   <?php 
-                    $subtitle = get_sub_field('hero_slide_subtitle');
                     $title = get_sub_field('hero_slide_title');
                     $caption = get_sub_field('hero_slide_caption');
                   ?>
-                  <?php if($subtitle): ?>
-                    <p><?php echo esc_html($subtitle); ?></p>
-                  <?php endif; if($title): ?>
-                    <h1><?php echo esc_html($title); ?></h1>
+                  <?php if($title): ?>
+                    <span class="hero-slide-title"><?php echo esc_html($title); ?></h1>
                   <?php endif; if($caption): ?>
-                    <?php echo wp_kses_post($caption); ?>
+                    <p class="hero-slide-caption"><?php echo wp_kses_post($caption); ?></p>
                   <?php endif; ?>
 
                   <?php if(have_rows('hero_slide_buttons')): ?>
+                    <?php
+                      $onclick = '';
+                      if(is_admin() || is_customize_preview()){
+                        $onclick = 'pointer-events:none;';
+                      }
+                    ?>
                     <?php while(have_rows('hero_slide_buttons')): the_row(); ?>
                       <?php
                         $btn_link = get_sub_field('button_link');
                         if($btn_link): ?>
-                          <a href="<?php echo esc_url($btn_link['url']); ?>" class="btn-main">
+                          <a href="<?php echo esc_url($btn_link['url']); ?>" class="btn-main my-3" style="<?php echo $onclick; ?>">
                             <?php echo esc_html($btn_link['title']); ?>
                           </a>
                       <?php endif; ?>

@@ -85,6 +85,14 @@ function enqueue_scripts(){
     true
   );
 
+  wp_register_script(
+    'hero-slider-script',
+    get_stylesheet_directory_uri() . '/blocks/hero-slider/script.js',
+    array('jquery', $handle),
+    THEME_VERSION,
+    true
+  );   
+
   wp_enqueue_script('bootstrap-scripts');
   wp_enqueue_script($handle);
 }
@@ -111,6 +119,14 @@ function enqueue_block_editor_scripts(){
     THEME_VERSION,
     true
   );
+
+  wp_register_script(
+    'hero-slider-script',
+    get_stylesheet_directory_uri() . '/blocks/hero-slider/script.js',
+    array('jquery', $handle),
+    THEME_VERSION,
+    true
+  );   
 
   wp_enqueue_script('bootstrap-scripts');
   wp_enqueue_script($handle);

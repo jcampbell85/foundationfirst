@@ -1,7 +1,7 @@
   <footer id="footer">
     <?php
       $show_links = get_field('show_footer_contact_links');
-      if($show_links): ?>
+      if($show_links || is_search()): ?>
         <?php if(have_rows('footer_contact_links', 'option')): ?>
           <div class="footer-contact-links">
             <div class="container-fluid">

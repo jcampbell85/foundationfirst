@@ -1,0 +1,24 @@
+{
+  "name": "ffv/search-field",
+  "title": "Search Field",
+  "description": "Add a search field",
+  "style": "file:./style.css",
+  "script": "",
+  "category": "childressagency",
+  "icon": "search",
+  "apiVersion": 2,
+  "keywords": [],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "render.php"
+  },
+  "styles": [],
+  "supports": {
+    "align": true,
+    "spacing": {
+      "margin": true,
+      "padding": false
+    }
+  },
+  "attributes": {}
+}
