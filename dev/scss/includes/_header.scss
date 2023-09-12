@@ -28,6 +28,7 @@
 
   .btn-main{
     margin-left: 15px;
+    white-space: nowrap;
 
     span{
       display: none;
@@ -51,6 +52,7 @@
 
   .btn-main{
     margin: 7px;
+    white-space: nowrap;
   }
 }
 
@@ -183,7 +185,7 @@
   }
 
   body{
-    padding-top: 190px !important;
+    padding-top: 158px !important;
   }
 
 }

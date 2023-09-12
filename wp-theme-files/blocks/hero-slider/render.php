@@ -5,7 +5,7 @@
         <?php while(have_rows('hero_slides')): the_row(); ?>
           <?php
             $hero_image = get_sub_field('hero_slide_image');
-            if($hero_image){
+            if(!$hero_image){
               $hero_image = get_field('default_hero_slide_image', 'option');
             }
             $slide_speed = get_sub_field('hero_slide_speed');
@@ -23,7 +23,7 @@
                     $caption = get_sub_field('hero_slide_caption');
                   ?>
                   <?php if($title): ?>
-                    <span class="hero-slide-title"><?php echo esc_html($title); ?></h1>
+                    <span class="hero-slide-title"><?php echo esc_html($title); ?></span>
                   <?php endif; if($caption): ?>
                     <p class="hero-slide-caption"><?php echo wp_kses_post($caption); ?></p>
                   <?php endif; ?>

@@ -61,8 +61,8 @@
             'container' => '',
             'container_id' => '',
             'container_class' => '',
-            'menu_id' => '',
-            'menu_class' => 'navbar-nav',
+            'menu_id' => 'footer-nav',
+            'menu_class' => 'nav justify-content-center',
             'echo' => true,
             'fallback_cb' => 'ffv_footer_fallback_menu',
             'items_wrap' => '<ul id="%1$s" class="%2$s">%3$s</ul>',
@@ -77,7 +77,7 @@
       <div class="container-fluid">
         <div class="copyright-social">
           <div class="row">
-            <div class="col-md-4 col-lg-3 order-md-3">
+            <div class="col-md-4 order-md-3">
               <div class="social justify-content-center justify-content-md-end">
                 <?php get_template_part('partials/social_links'); ?>
               </div>

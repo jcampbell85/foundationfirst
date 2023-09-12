@@ -19,6 +19,12 @@
   color: #fff;
 }
 
+.hero-slide-title{
+  font-family: $font-family-alt;
+  font-size: $font-size-extra-large;
+  font-weight: $font-weight-bold;
+}
+
 .hero-slide-caption{
   font-size: $font-size-medium;
 }
@@ -55,6 +61,16 @@
   .hero-slider-pager{
     &.swiper-pagination-bullets{
       padding-left: calc(((100vw - 1400px) / 2) + 15px);
+    }
+  }
+}
+
+@media (max-width: 575px){
+  #hero-slider{
+    .swiper-slide{
+      &:after{
+        background: #09344E;
+      }
     }
   }
 }
