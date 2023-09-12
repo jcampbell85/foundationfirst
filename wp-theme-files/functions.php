@@ -8,7 +8,7 @@ switch(wp_get_environment_type()){
   case 'development':
   case 'staging':
     if(current_user_can('manage_options')){
-      define('WP_DEBUG', true);
+      //define('WP_DEBUG', true);
       add_action('wp_footer', __NAMESPACE__ . '\show_template');
     }
   break;
@@ -73,7 +73,7 @@ function enqueue_scripts(){
     'bootstrap-scripts',
     'https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js',
     array('jquery'),
-    '5.2.3',
+    '5.3.1',
     true
   );
 
@@ -108,7 +108,7 @@ function enqueue_block_editor_scripts(){
     'bootstrap-scripts',
     'https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js',
     array('jquery'),
-    '5.2.3',
+    '5..3.1',
     true
   );
 
