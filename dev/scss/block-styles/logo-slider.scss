@@ -1,0 +1,19 @@
+.logos-slider{
+  .swiper-wrapper{
+    transition-timing-function: linear !important;
+    align-items: center;
+  }
+
+  .swiper-slide{
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: auto;
+    padding: 0px 40px;
+
+    img{
+      max-height: 110px;
+    }
+  }
+}

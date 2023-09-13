@@ -1,0 +1,18 @@
+{
+  "name": "ffv/logo-slider",
+  "title": "Logo Slider",
+  "description": "Add a marquee style logo slider",
+  "style": "file:./style.css",
+  "script": "logo-slider-script",
+  "category": "childressagency",
+  "icon": "slides",
+  "apiVersion": 2,
+  "keywords": [],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "render.php"
+  },
+  "styles": [],
+  "supports": {},
+  "attributes": {}
+}
