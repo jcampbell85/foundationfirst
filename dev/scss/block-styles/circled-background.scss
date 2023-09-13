@@ -1,0 +1,30 @@
+.circled-bg{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  width: 100%;
+}
+
+.circled-bg_image{
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+
+.circled-bg_content{
+  position: relative;
+  z-index: 5;
+  padding: 50px;
+  text-align: center;
+
+  img{
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
