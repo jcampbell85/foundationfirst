@@ -171,6 +171,13 @@ add_action('wp_enqueue_scripts', __NAMESPACE__ . '\enqueue_styles', 8);
 function enqueue_styles(){
   $handle = __NAMESPACE__ . '-css';
 
+  // wp_register_style(
+  //   'google-fonts',
+  //   'https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap',
+  //   array(),
+  //   THEME_VERSION
+  // );
+
   wp_register_style(
     $handle,
     get_stylesheet_directory_uri() . '/style.css',
@@ -178,6 +185,7 @@ function enqueue_styles(){
     THEME_VERSION
   );
 
+  //wp_enqueue_style('google-fonts');
   wp_enqueue_style($handle);
 }
 

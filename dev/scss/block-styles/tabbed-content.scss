@@ -1,0 +1,35 @@
+@import "../variables";
+
+.tabbed-content_tabs{
+  margin-bottom: 40px;
+
+  &.nav-pills{
+    .nav-link{
+      background-color: transparent;
+      color: #fff;
+      font-family: $font-family-alt;
+      font-size: $font-size-medium;
+      font-weight: $font-weight-bold;
+      border-radius: 0;
+
+      &:hover,
+      &:focus,
+      &.active{
+        color: $color-secondary;
+        border-bottom: 3px solid $color-secondary;
+      }
+    }
+  }
+}
+
+.tabbed-content_panel{
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 40px 15px;
+  color: #707070;
+
+  img{
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
