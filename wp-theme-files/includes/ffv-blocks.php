@@ -66,6 +66,14 @@ function register_custom_block_styles(){
       'label' => esc_html__('Rounded with Drop Shadow', 'ffv')
     )
   );
+
+  register_block_style(
+    'core/group',
+    array(
+      'name' => 'drop-shadow',
+      'label' => esc_html__('Drop Shadow', 'ffv')
+    )
+  );
 }
 
 /**
@@ -80,7 +88,8 @@ function customize_core_block_styles(){
       'core/heading',
       'core/paragraph',
       'core/media-text',
-      'core/image'
+      'core/image',
+      'core/group'
     ),
     'ffv'
   );
