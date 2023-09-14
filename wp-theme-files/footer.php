@@ -1,7 +1,7 @@
   <footer id="footer">
     <?php
       $show_links = get_field('show_footer_contact_links');
-      if($show_links || is_search()): ?>
+      if($show_links || is_search() || is_post_type_archive('tribe_events')): ?>
         <?php if(have_rows('footer_contact_links', 'option')): ?>
           <div class="footer-contact-links">
             <div class="container-fluid">
@@ -45,7 +45,7 @@
         $newsletter_signup_bg_style = 'background-image:url(' . esc_url($newsletter_signup_bg['url']) . ');';
       }
     ?>
-    <div class="newsletter-nav<?php if($show_links){ echo ' pt-220'; } ?>" style="<?php echo $newsletter_signup_bg_style; ?>">
+    <div class="newsletter-nav<?php if($show_links || is_search() || is_post_type_archive('tribe_events')){ echo ' pt-220'; } ?>" style="<?php echo $newsletter_signup_bg_style; ?>">
       <div class="container-fluid">
         <div class="newsletter-form">
           <?php the_field('newsletter_signup_intro', 'option'); ?>

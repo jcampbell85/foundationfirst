@@ -188,6 +188,7 @@ add_action('after_setup_theme', __NAMESPACE__ . '\theme_setup');
 function theme_setup(){
   add_theme_support('post-thumbnails');
   //add_image_size( string $name, int $width, int $height, bool|array $crop = false )
+  add_image_size('circle-card', 315, 315, true);
 
   add_theme_support(
     'html5',
