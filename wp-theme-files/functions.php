@@ -264,7 +264,14 @@ function register_post_types(){
     'staff',
     esc_html__('Staff', 'ffv'),
     esc_html__('Staff', 'ffv'),
-    'dashicons-groups'
+    'dashicons-groups',
+    array(
+      'supports' => array(
+        'title',
+        'custom-fields',
+        'revisions',
+      )
+    )
   );
 }
 
@@ -366,4 +373,19 @@ function login_headerurl($url){
 add_action('admin_footer', __NAMESPACE__ . '\add_svg_sprite_to_editor');
 function add_svg_sprite_to_editor(){
   get_template_part('partials/sprites.svg');
+}
+
+function create_staff_card($staff_id){
+  $args['staff_card_name'] = get_the_title($staff_id);
+
+  $staff_card_title = get_field('staff_title', $staff_id);
+  $args['staff_card_title'] = ($staff_card_title) ? $staff_card_title : '';
+
+  $staff_card_position = get_field('staff_position', $staff_id);
+  $args['staff_card_position'] = ($staff_card_position) ? $staff_card_position : '';
+
+  $staff_card_email = get_field('staff_email', $staff_id);
+  $args['staff_card_email'] = ($staff_card_email) ? $staff_card_email : '';
+
+  get_template_part('partials/content', 'staff_card', $args);
 }
