@@ -74,6 +74,13 @@ function register_custom_block_styles(){
       'label' => esc_html__('Drop Shadow', 'ffv')
     )
   );
+  register_block_style(
+    'core/group',
+    array(
+      'name' => 'inline-images',
+      'label' => esc_html__('Inline Images', 'ffv')
+    )
+  );
 }
 
 /**
