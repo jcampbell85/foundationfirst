@@ -1,35 +1,76 @@
 @import "../variables";
 
-.tabbed-content_tabs{
-  margin-bottom: 40px;
+.strategies-tabs{
+  .tabbed-content_tabs{
+    margin-bottom: 40px;
 
-  &.nav-pills{
-    .nav-link{
-      background-color: transparent;
-      color: #fff;
-      font-family: $font-family-alt;
-      font-size: $font-size-medium;
-      font-weight: $font-weight-bold;
-      border-radius: 0;
+    &.nav-pills{
+      .nav-link{
+        background-color: transparent;
+        color: #fff;
+        font-family: $font-family-alt;
+        font-size: $font-size-medium;
+        font-weight: $font-weight-bold;
+        border-radius: 0;
 
-      &:hover,
-      &:focus,
-      &.active{
-        color: $color-secondary;
-        border-bottom: 3px solid $color-secondary;
+        &:hover,
+        &:focus,
+        &.active{
+          color: $color-secondary;
+          border-bottom: 3px solid $color-secondary;
+        }
       }
+    }
+  }
+
+  .tabbed-content_panel{
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 40px 15px;
+    color: #707070;
+
+    img{
+      margin-left: auto;
+      margin-right: auto;
     }
   }
 }
 
-.tabbed-content_panel{
-  background-color: #fff;
-  border-radius: 10px;
-  padding: 40px 15px;
-  color: #707070;
+.timeline-tabs{
+  .tabbed-content_tabs{
+    margin-bottom: 25px;
 
-  img{
-    margin-left: auto;
-    margin-right: auto;
+    &.nav-pills{
+      .nav-item{
+        box-shadow: 1px 0px 0px 0px rgba(131, 131, 131, 1);
+
+        &:last-child{
+          box-shadow: none;
+        }
+      }
+
+      .nav-link{
+        background-color: transparent;
+        color: #838383;
+        font-family: $font-family-alt;
+        font-size: $font-size-medium;
+        font-weight: $font-weight-bold;
+        border-radius: 0;
+
+        &:hover,
+        &:focus,
+        &.active{
+          color: $color-tertiary;
+        }
+      }
+    }
+  }
+
+  .tabbed-content_panel{
+    background-color: #fff;
+    border-radius: 10px;
+    border: 2px solid $color-tertiary;
+    padding: 40px 15px;
+    color: $color-senary;
   }
 }
