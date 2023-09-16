@@ -1,0 +1,89 @@
+$dropdown-1-svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41.999 41.999"><path id="select-open-1" d="M-45,47a20.862,20.862,0,0,1-14.849-6.15A20.862,20.862,0,0,1-66,26a20.862,20.862,0,0,1,6.15-14.849A20.862,20.862,0,0,1-45,5a20.862,20.862,0,0,1,14.849,6.15A20.862,20.862,0,0,1-24,26a20.862,20.862,0,0,1-6.15,14.849A20.862,20.862,0,0,1-45,47Zm-3.779-30a1.157,1.157,0,0,0-.823.341,1.165,1.165,0,0,0-.045,1.6l6.67,6.675-6.67,6.67a1.16,1.16,0,0,0-.265,1.28,1.161,1.161,0,0,0,1.076.72h.014a1.148,1.148,0,0,0,.82-.345l7.5-7.5a1.15,1.15,0,0,0,.342-.823A1.15,1.15,0,0,0-40.5,24.8L-48,17.3A1.164,1.164,0,0,0-48.779,17Z" transform="translate(47 66) rotate(90)" fill="#fff"/></svg>';
+
+$dropdown-2-svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41.05 41.05"><g transform="translate(-9.396 -12.81)"><path d="M44.435,18.821A20.524,20.524,0,1,1,29.922,12.81a20.524,20.524,0,0,1,14.512,6.011Zm3.786,14.512a18.3,18.3,0,1,0-5.359,12.938,18.3,18.3,0,0,0,5.359-12.938" transform="translate(0)" fill="#838383"/><path d="M150.3,142h0a1.73,1.73,0,0,1,1.725,1.725v8.236h8.233a1.73,1.73,0,0,1,1.725,1.725h0a1.73,1.73,0,0,1-1.725,1.723h-8.233v8.238a1.731,1.731,0,0,1-1.725,1.725h0a1.731,1.731,0,0,1-1.725-1.725v-8.238h-8.236a1.73,1.73,0,0,1-1.725-1.725h0a1.73,1.73,0,0,1,1.725-1.725h8.236v-8.234A1.73,1.73,0,0,1,150.3,142" transform="translate(-120.374 -120.352)" fill="#838383" fill-rule="evenodd"/></g></svg>';
+
+
+.frm_forms{
+  .form-group{
+    margin-bottom: 30px;
+  }
+
+  label{
+    clip: rect(0,0,0,0)!important;
+    border: 0!important;
+    height: 1px!important;
+    margin: -1px!important;
+    overflow: hidden!important;
+    padding: 0!important;
+    white-space: nowrap!important;
+    width: 1px!important;
+    position: absolute!important;    
+  } 
+  
+  .form-control{
+    background-color: transparent;
+    color: #838383;
+    border: 2px solid #838383;
+    border-radius: 36px;
+    padding: 14px 32px;
+    font-family: $font-family-alt;
+    font-weight: $font-weight-bold;
+
+    &::placeholder{
+      color: #838383;
+      font-family: $font-family-alt;
+      font-weight: $font-weight-bold;
+    }
+  }  
+
+  select.form-control{
+    color: #838383;
+    font-family: $font-family-alt;
+    font-weight: $font-weight-bold;
+    background-image: url(svg-encode($dropdown-2-svg));
+    background-size: 34px;
+    background-repeat: no-repeat;
+    background-position: 97% 50%;
+  }
+  
+  .frm_dropzone.frm_single_upload{
+    max-width: none;
+
+    .frmsvg{
+      width: 90px;
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .dz-message{
+      border-color: #838383;
+    }
+  }
+
+  .form-light{
+    .form-control{
+      color: #fff;
+      border: 2px solid #F5F4F4;
+
+      &::placeholder{
+        color: #fff;
+      }
+    }
+
+    select.form-control{
+      color: #fff;
+      background-image: url(svg-encode($dropdown-1-svg));
+
+      option{
+        color: #000;
+      }
+    }
+  }
+}
+
+.newsletter-form{
+  .btn.btn-default.frm_button_submit{
+    width: 100%;
+  }
+}
