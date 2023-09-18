@@ -3,8 +3,14 @@
   <div id="acc-<?php echo $accordion_id; ?>" class="accordion accordion-flush">
     <?php $i = 0; while(have_rows('accordion_items')): the_row(); ?>
       <?php $accordion_id_i = $accordion_id . '-' . $i; ?>
-      <div class="accordion-item">
+      <?php $logo = get_sub_field('accordion_item_heading_logo'); ?>
+      <div class="accordion-item<?php if($logo){ echo ' has-logo'; } ?>">
         <h3 id="heading-<?php echo $accordion_id_i; ?>" class="accordion-header">
+          <?php if($logo): ?>
+            <span class="accordion-header_logo">
+              <img src="<?php echo esc_url($logo['url']); ?>" alt="<?php echo esc_attr($logo['alt']); ?>" />
+            </span>
+          <?php endif; ?>
           <button type="button"
               class="accordion-button collapsed"
               data-bs-toggle="collapse"

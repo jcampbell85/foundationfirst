@@ -4,6 +4,27 @@
   box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.16);
   border-radius: 10px;
 }
+.accordion.accordion-flush .accordion-item .accordion-header {
+  position: relative;
+}
+.accordion.accordion-flush .accordion-item .accordion-header_logo {
+  position: absolute;
+  height: 80px;
+  width: 80px;
+  top: -5px;
+  left: -20px;
+  background-color: #fff;
+  padding: 5px;
+  border-radius: 50%;
+  box-shadow: 0px 0px 30px rgba(0, 0, 0, 0.16);
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.accordion.accordion-flush .accordion-item .accordion-header_logo img {
+  max-width: 80%;
+}
 .accordion.accordion-flush .accordion-item .accordion-button {
   border-bottom: none;
   box-shadow: none;
@@ -32,8 +53,14 @@
   border: none;
   box-shadow: none;
 }
-.accordion.accordion-flush .accordion-body {
+.accordion.accordion-flush .accordion-item .accordion-body {
   border-top: none;
   padding-top: 0;
   padding-left: 32px;
+}
+.accordion.accordion-flush .accordion-item.has-logo .accordion-button {
+  padding-left: 80px;
+}
+.accordion.accordion-flush .accordion-item.has-logo .accordion-body {
+  padding-left: 80px;
 }
