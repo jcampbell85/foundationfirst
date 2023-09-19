@@ -8,7 +8,8 @@ $dropdown-2-svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41.05 41.
     margin-bottom: 30px;
   }
 
-  label{
+
+  label.frm_primary_label{
     clip: rect(0,0,0,0)!important;
     border: 0!important;
     height: 1px!important;
@@ -78,6 +79,27 @@ $dropdown-2-svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41.05 41.
       option{
         color: #000;
       }
+    }
+  }
+
+  .frm_repeat_buttons{
+    margin-bottom: 24px;
+    margin-top: -20px;
+  }
+
+  .frm_description{
+    font-size: 16px;
+    font-style: italic;
+    margin-left: 26px;
+    margin-top: 2px;
+  }
+
+  .frm_combo_inputs_container{
+    .frm_form_field{
+      margin-bottom: 15px;
+    }
+    .frm_description{
+      display: none;
     }
   }
 }
