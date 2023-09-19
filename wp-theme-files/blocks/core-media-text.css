@@ -1,3 +1,7 @@
+.wp-block-media-text.is-style-small-icon{
+  grid-template-columns: 60px auto !important;
+}
+
 .wp-block-media-text.is-style-small-icon .wp-block-media-text__media img{
   display: block;
   max-width: 34px;
