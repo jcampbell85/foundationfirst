@@ -8,7 +8,7 @@
     $onclick = 'pointer-events:none;';
   }
 ?>
-<a href="<?php echo esc_url($link['url']); ?>" class="circle-card">
+<a href="<?php echo esc_url($link['url']); ?>" class="circle-card" style="<?php echo $onclick; ?>">
   <img src="<?php echo esc_url($image['sizes']['circle-card']); ?>" alt="" />
   <h3><?php echo esc_html($title); ?></h3>
 </a>
