@@ -1,0 +1,53 @@
+@import "../variables";
+
+#qtip-slider{
+  position: relative;
+  padding-top: 20px;
+  
+  .swiper-slide{
+    height: auto;
+    padding: 26px;
+  }
+
+  .qtip-slide{
+    padding: 15px;
+    background-color: #fff;
+    box-shadow: 0px 3px 20px rgba(0,0,0,.16);
+    border-radius: 10px;
+
+    &_image{
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    &_content{
+      height: 100%;
+      display: flex; 
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: center;
+      padding: 15px;
+    }
+  }
+}
+
+.qtip-slider-pager{
+  &.swiper-pagination-bullets{
+    top: 0px; 
+    bottom: auto;
+    text-align: center;
+
+    .swiper-pagination-bullet{
+      height: 16px;
+      width: 16px;
+      background-color: #838383;
+      opacity: 1;
+      transition: $transition-normal;
+    }
+
+    .swiper-pagination-bullet-active{
+      opacity: 1;
+      background-color: $color-quinary;
+    }
+  }
+}

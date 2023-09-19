@@ -1,0 +1,19 @@
+{
+  "name": "ffv/qtip-slider",
+  "title": "Q Tip Slider",
+  "description": "Add a slider with image and content.",
+  "style": "file:./style.css",
+  "script": "qtip-slider-script",
+  "category": "childressagency",
+  "icon": "slides",
+  "apiVersion": 2,
+  "version": "1.0.0",
+  "keywords": [],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "render.php"
+  },
+  "styles": [],
+  "supports": {},
+  "attributes": {}
+}
