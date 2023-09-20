@@ -102,6 +102,16 @@ $dropdown-2-svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41.05 41.
       display: none;
     }
   }
+
+  .contact-area-form{
+    padding: 24px 15px;
+    box-shadow: 0px 0px 30px rgba(0,0,0,.16);
+    border-radius: 10px;
+
+    .frm_form_title{
+      font-size: $font-size-large;
+    }
+  }
 }
 
 .newsletter-form{

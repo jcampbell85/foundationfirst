@@ -83,3 +83,17 @@ img.alignright{
 .mb-0>img{
   margin-bottom: 0 !important;
 }
+
+.wp-block-cover{
+  &.contact-area-info{
+    box-shadow: 0px 0px 30px rgba(0,0,0,.16);
+    
+    .wp-block-cover__background.has-background-dim.has-background-dim-90{
+      opacity: .95;
+    }
+
+    .wp-block-cover__image-background{
+      object-fit: contain;
+    }
+  }
+}
