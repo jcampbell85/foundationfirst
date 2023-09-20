@@ -20,7 +20,7 @@
 
                         $contact_link_title = get_sub_field('contact_link_title');
                         $contact_location = urlencode($contact_link_title);
-                        $contact_link = add_query_arg('location', $contact_location, home_url('contact'));
+                        $contact_link = add_query_arg('location', $contact_location, home_url('contact-' . $contact_location));
                       ?>
                       <a href="<?php echo esc_url($contact_link); ?>" class="contact-location" style="<?php echo $contact_link_bg_style; ?>">
                         <?php if($contact_link_icon): ?>
