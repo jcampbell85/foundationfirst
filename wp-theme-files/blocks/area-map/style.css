@@ -1,0 +1,58 @@
+.area-map {
+  box-shadow: 0px 0px 30px rgba(0, 0, 0, 0.16);
+}
+.area-map svg {
+  width: 100%;
+  height: auto;
+}
+.area-map .rap .rap-area {
+  stroke: #538000;
+  stroke-width: 1px;
+}
+.area-map .rap .rap-title {
+  color: #538000;
+  fill: #538000;
+  font-family: "montserrat", "Trebuchet MS", "Arial", sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+}
+.area-map .rap:hover {
+  text-decoration: none;
+}
+.area-map .rap:hover .rap-area {
+  stroke-width: 3px;
+}
+.area-map .lfc .lfc-area {
+  stroke: #11689B;
+  stroke-width: 1px;
+}
+.area-map .lfc .lfc-title {
+  color: #11689B;
+  fill: #11689B;
+  font-family: "montserrat", "Trebuchet MS", "Arial", sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+}
+.area-map .lfc:hover {
+  text-decoration: none;
+}
+.area-map .lfc:hover .lfc-area {
+  stroke-width: 3px;
+}
+.area-map .gpw .gpw-area {
+  stroke: #E67300;
+  stroke-width: 1px;
+}
+.area-map .gpw .gpw-title {
+  color: #E67300;
+  fill: #E67300;
+  font-family: "montserrat", "Trebuchet MS", "Arial", sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+}
+.area-map .gpw:hover {
+  text-decoration: none;
+}
+.area-map .gpw:hover .gpw-area {
+  stroke-width: 3px;
+}

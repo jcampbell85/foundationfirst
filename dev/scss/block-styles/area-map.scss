@@ -1,0 +1,79 @@
+@import "../variables";
+
+.area-map{
+  box-shadow: 0px 0px 30px rgba(0,0,0,.16);
+
+  svg{
+    width: 100%;
+    height: auto;
+  }
+
+  .rap{
+    .rap-area{
+      stroke: $color-quaternary;
+      stroke-width: 1px;
+    }
+
+    .rap-title{
+      color: $color-quaternary;
+      fill: $color-quaternary;
+      font-family: $font-family-main;
+      font-weight: $font-weight-bold;
+      font-size: 24px;
+    }
+
+    &:hover{
+      text-decoration: none;
+
+      .rap-area{
+        stroke-width: 3px;
+      }
+    }
+  }
+
+  .lfc{
+    .lfc-area{
+      stroke: $color-tertiary;
+      stroke-width: 1px;
+    }
+
+    .lfc-title{
+      color: $color-tertiary;
+      fill: $color-tertiary;
+      font-family: $font-family-main;
+      font-weight: $font-weight-bold;
+      font-size: 24px;
+    }
+
+    &:hover{
+      text-decoration: none;
+
+      .lfc-area{
+        stroke-width: 3px;
+      }
+    }
+  }
+
+  .gpw{
+    .gpw-area{
+      stroke: $color-quinary;
+      stroke-width: 1px;
+    }
+
+    .gpw-title{
+      color: $color-quinary;
+      fill: $color-quinary;
+      font-family: $font-family-main;
+      font-weight: $font-weight-bold;
+      font-size: 24px;
+    }
+
+    &:hover{
+      text-decoration: none;
+
+      .gpw-area{
+        stroke-width: 3px;
+      }
+    }
+  }
+}
