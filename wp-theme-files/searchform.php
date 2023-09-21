@@ -1,4 +1,4 @@
-<form id="search-form" action="<?php echo esc_url(home_url()); ?>" method="get">
+<form id="search-form" action="<?php echo esc_url(home_url()); ?>" method="get" class="ffv-search-form">
   <div class="input-group">
     <input type="text" 
         name="s" 

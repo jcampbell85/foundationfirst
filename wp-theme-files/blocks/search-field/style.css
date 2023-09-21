@@ -1,0 +1,27 @@
+.ffv-search-form .form-control {
+  background-color: transparent;
+  color: #838383;
+  border: 2px solid #838383;
+  border-radius: 36px;
+  padding: 14px 32px;
+  font-family: "fot-tsukubrdgothic-std", "Courier New", serif;
+  font-weight: 700;
+}
+.ffv-search-form .form-control::placeholder {
+  color: #838383;
+  font-family: "fot-tsukubrdgothic-std", "Courier New", serif;
+  font-weight: 700;
+}
+.ffv-search-form .btn-search-field {
+  background-color: #fff;
+  border: 2px solid #838383;
+  border-left: none;
+  border-top-right-radius: 36px;
+  border-bottom-right-radius: 36px;
+  padding: 0px 24px;
+}
+.ffv-search-form .search-field-icon {
+  height: 40px;
+  width: 40px;
+  fill: #000;
+}
