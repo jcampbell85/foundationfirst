@@ -1,0 +1,12 @@
+.wp-block-image.is-style-drop-shadow{
+  img{
+    box-shadow: 0px 0px 30px rgba(0, 0, 0, .16);
+  }
+}
+
+.wp-block-image.is-style-rounded-drop-shadow{
+  img{
+    border-radius: 50%;
+    box-shadow: 0px 0px 30px rgba(0, 0, 0, .16);
+  }
+}

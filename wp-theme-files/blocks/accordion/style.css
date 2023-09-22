@@ -1,0 +1,66 @@
+.accordion.accordion-flush .accordion-item {
+  border-bottom: none;
+  margin-bottom: 25px;
+  box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.16);
+  border-radius: 10px;
+}
+.accordion.accordion-flush .accordion-item .accordion-header {
+  position: relative;
+}
+.accordion.accordion-flush .accordion-item .accordion-header_logo {
+  position: absolute;
+  height: 80px;
+  width: 80px;
+  top: -5px;
+  left: -20px;
+  background-color: #fff;
+  padding: 5px;
+  border-radius: 50%;
+  box-shadow: 0px 0px 30px rgba(0, 0, 0, 0.16);
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.accordion.accordion-flush .accordion-item .accordion-header_logo img {
+  max-width: 80%;
+}
+.accordion.accordion-flush .accordion-item .accordion-button {
+  border-bottom: none;
+  box-shadow: none;
+  background-color: #F0F0F0;
+  font-size: 1.5556rem;
+  color: #414040;
+}
+.accordion.accordion-flush .accordion-item .accordion-button:after {
+  background-image: url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41.05 41.05"%3E%3Cg transform="translate(-9.396 -12.81)"%3E%3Cpath d="M44.435,18.821A20.524,20.524,0,1,1,29.922,12.81a20.524,20.524,0,0,1,14.512,6.011Zm3.786,14.512a18.3,18.3,0,1,0-5.359,12.938,18.3,18.3,0,0,0,5.359-12.938" transform="translate(0)" fill="%23838383"/%3E%3Cpath d="M150.3,142h0a1.73,1.73,0,0,1,1.725,1.725v8.236h8.233a1.73,1.73,0,0,1,1.725,1.725h0a1.73,1.73,0,0,1-1.725,1.723h-8.233v8.238a1.731,1.731,0,0,1-1.725,1.725h0a1.731,1.731,0,0,1-1.725-1.725v-8.238h-8.236a1.73,1.73,0,0,1-1.725-1.725h0a1.73,1.73,0,0,1,1.725-1.725h8.236v-8.234A1.73,1.73,0,0,1,150.3,142" transform="translate(-120.374 -120.352)" fill="%23838383" fill-rule="evenodd"/%3E%3C/g%3E%3C/svg%3E');
+  height: 24px;
+}
+.accordion.accordion-flush .accordion-item .accordion-button:not(.collapsed) {
+  background-color: #fff;
+  box-shadow: none;
+  border-bottom: none;
+}
+.accordion.accordion-flush .accordion-item .accordion-button:not(.collapsed):after {
+  background-image: url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41.05 41.05"%3E%3Cg transform="translate(23.44 -23.702) rotate(45)"%3E%3Cpath d="M44.435,18.821A20.524,20.524,0,1,1,29.922,12.81a20.524,20.524,0,0,1,14.512,6.011Zm3.786,14.512a18.3,18.3,0,1,0-5.359,12.938,18.3,18.3,0,0,0,5.359-12.938" transform="translate(0)" fill="%23838383"/%3E%3Cpath d="M150.3,142h0a1.73,1.73,0,0,1,1.725,1.725v8.236h8.233a1.73,1.73,0,0,1,1.725,1.725h0a1.73,1.73,0,0,1-1.725,1.723h-8.233v8.238a1.731,1.731,0,0,1-1.725,1.725h0a1.731,1.731,0,0,1-1.725-1.725v-8.238h-8.236a1.73,1.73,0,0,1-1.725-1.725h0a1.73,1.73,0,0,1,1.725-1.725h8.236v-8.234A1.73,1.73,0,0,1,150.3,142" transform="translate(-120.374 -120.352)" fill="%23838383" fill-rule="evenodd"/%3E%3C/g%3E%3C/svg%3E');
+  height: 24px;
+  transform: rotate(360deg);
+}
+.accordion.accordion-flush .accordion-item:focus {
+  border: none;
+}
+.accordion.accordion-flush .accordion-item:focus:not(.collapsed) {
+  border: none;
+  box-shadow: none;
+}
+.accordion.accordion-flush .accordion-item .accordion-body {
+  border-top: none;
+  padding-top: 0;
+  padding-left: 32px;
+}
+.accordion.accordion-flush .accordion-item.has-logo .accordion-button {
+  padding-left: 80px;
+}
+.accordion.accordion-flush .accordion-item.has-logo .accordion-body {
+  padding-left: 80px;
+}

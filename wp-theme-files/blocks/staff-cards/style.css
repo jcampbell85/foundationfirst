@@ -1,0 +1,29 @@
+.staff-card {
+  background-color: #fff;
+  box-shadow: 0px 0px 30px rgba(0, 0, 0, 0.16);
+  border-radius: 10px;
+  padding: 24px 15px;
+  width: 100%;
+}
+.staff-card_name {
+  margin-bottom: 5px;
+  color: #000;
+}
+.staff-card_title {
+  color: #11689B;
+}
+.staff-card_position {
+  color: #707070 !important;
+  margin-bottom: 15px;
+}
+.staff-card_email .staff-card_email-icon {
+  height: 30px;
+  width: 30px;
+  fill: #11689B;
+}
+.staff-card_email:hover, .staff-card_email:focus {
+  text-decoration: none;
+}
+.staff-card_email:hover .staff-card_email-icon, .staff-card_email:focus .staff-card_email-icon {
+  fill: #538000;
+}

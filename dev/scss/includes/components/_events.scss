@@ -1,0 +1,85 @@
+.tribe-common,
+.tribe-events-widget{
+  .tribe-events-widget-events-list__header-title{
+    font-size: $font-size-large !important;
+    font-family: $font-family-alt !important;
+    font-weight: $font-weight-bold !important;
+  }
+
+  .tribe-events-widget-events-list__event-row{
+    box-shadow: 0px 3px 6px rgba(0,0,0,.16);
+    padding: 14px 0px;
+    position: relative;
+    border-radius: 10px;
+  }
+
+  .tribe-events-widget-events-list__event-title{
+    &.tribe-common-h7{
+      font-size: $font-size-medium !important;
+      font-family: $font-family-alt;
+      font-weight: $font-weight-bold;
+      line-height: 1.2em !important;
+    }
+  }
+
+  .tribe-events-widget-events-list__event-datetime{
+    font-size: $font-size-small;
+    font-family: $font-family-main !important;
+  }
+
+  .tribe-events-widget-events-list__event-date-tag-month{
+    font-size: $font-size-extra-small !important;
+  }
+
+  .tribe-events-widget-events-list__event-date-tag-daynum{
+    &.tribe-common-h2{
+      font-size: $font-size-medium;
+      font-family: $font-family-alt;
+      font-weight: $font-weight-bold;
+    }
+  }
+
+  .tribe-events-widget-events-list__event-title-link{
+    &:after{
+      content: "";
+      position: absolute;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      z-index: 1;
+    }
+  }
+
+  .tribe-events-widget-events-list__view-more-link{
+    display: inline-block;
+    text-align: center;
+    border: none !important;
+    border-radius: 26px;
+    padding: 14px 32px;
+    font-family: $font-family-alt;
+    font-weight: $font-weight-bold;
+    $font-size: $font-size-normal;
+    color: #000;
+    background-color: $color-primary;
+    text-decoration: none;
+    box-shadow: $box-shadow;
+    font-size: $font-size-normal !important;
+
+    &:hover,
+    &:focus{
+      text-decoration: none;
+      color: #000 !important;
+      background-color: $color-secondary;
+      border-bottom: none !important;
+    }
+
+    &:visited{
+      color: #000 !important;
+    }
+    
+    &:active{
+      border-bottom: none !important;
+    }
+  }
+}

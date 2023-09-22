@@ -20,9 +20,27 @@ function create_options_pages(){
     ));
 
     acf_add_options_sub_page(array(
+      'page_title' => esc_html__('Header Settings', 'ffv'),
+      'menu_title' => esc_html__('Header Settings', 'ffv'),
+      'parent_slug' => 'ffv-settings'
+    ));
+
+    acf_add_options_sub_page(array(
+      'page_title' => esc_html__('Footer Settings', 'ffv'),
+      'menu_title' => esc_html__('Footer Settings', 'ffv'),
+      'parent_slug' => 'ffv-settings'
+    ));
+
+    acf_add_options_sub_page(array(
       'page_title' => esc_html__('Site Defaults', 'ffv'),
       'menu_title' => esc_html__('Site Defaults', 'ffv'),
       'parent_slug' => 'ffv-settings'
+    ));
+
+    acf_add_options_sub_page(array(
+      'page_title' => esc_html__('Events Page Intro Settings', 'ffv'),
+      'menu_title' => esc_html__('Events Page Intro', 'ffv'),
+      'parent_slug' => 'edit.php?post_type=tribe_events'
     ));
   }
 }

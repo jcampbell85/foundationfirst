@@ -25,9 +25,9 @@
 
 /* components */
 @import "main";
-
-
-@import "wordpress";
+@import "includes/components/buttons";
+@import "includes/components/events";
+@import "includes/components/forms";
 
 .wp-block{
   max-width: none;
@@ -45,9 +45,10 @@
   text-align: left;
 }
 
-.editor-styles-wrapper{
+.block-editor-block-list__layout.is-root-container{
   padding-left: 15px !important;
   padding-right: 15px !important;
+  padding-bottom: 100px !important;
 }
 
 .wp-block-wp-bootstrap-blocks-container{
@@ -64,4 +65,36 @@
   margin-left: -50vw;
   max-width: none !important;
   position: relative;
+}
+
+.acf-circled-bg-style{
+  label{
+    input{
+      display: none;
+    }
+
+    p{
+      margin: 0;
+      text-align: center;
+      font-weight: $font-weight-bold;
+    }
+
+    img{
+      max-width:75px;
+      border: 2px solid transparent;
+    }
+
+    &.selected{
+      img{
+        border-color: #000;
+      }
+    }
+  }
+
+  li{
+    display: inline-block;
+    list-style: none;
+    max-width: 80px;
+    float: none;
+  }
 }

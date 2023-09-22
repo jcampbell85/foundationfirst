@@ -1,0 +1,24 @@
+{
+  "name": "ffv/spotlight-social",
+  "title": "Spotlight Social Links",
+  "description": "Add social links for Community Taskforce Member Spotlight.",
+  "style": "file:./style.css",
+  "script": "",
+  "category": "childressagency",
+  "icon": "block-default",
+  "apiVersion": 2,
+  "keywords": [],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "render.php"
+  },
+  "styles": [],
+  "supports": {
+    "align": true,
+    "spacing": {
+      "margin": true,
+      "padding": false
+    }
+  },
+  "attributes": {}
+}

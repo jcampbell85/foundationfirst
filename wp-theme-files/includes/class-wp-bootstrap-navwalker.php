@@ -69,6 +69,8 @@ class bootstrap_5_wp_nav_menu_walker extends Walker_Nav_menu
     $nav_link_class = ( $depth > 0 ) ? 'dropdown-item ' : 'nav-link ';
     $attributes .= ( $args->walker->has_children ) ? ' class="'. $nav_link_class . $active_class . ' dropdown-toggle" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false"' : ' class="'. $nav_link_class . $active_class . '"';
 
+    $args->link_after = ($args->walker->has_children) ? ' <svg class="dropdown-toggle_icon"><use href="#icon-menu-open" /></svg>' : '';
+
     $item_output = $args->before;
     $item_output .= '<a' . $attributes . '>';
     $item_output .= $args->link_before . apply_filters('the_title', $item->title, $item->ID) . $args->link_after;

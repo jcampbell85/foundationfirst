@@ -1,0 +1,25 @@
+@import "../variables";
+
+.spotlight-social{
+  display: flex;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+
+  a{
+    margin: 5px;
+
+    .social-icon{
+      height: 40px;
+      width: 40px;
+      fill: $color-quinary;
+    }
+
+    &:hover{
+      text-decoration: none;
+
+      .social-icon{
+        fill: $color-primary;
+      }
+    }
+  }
+}

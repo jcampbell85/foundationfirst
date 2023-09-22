@@ -1,0 +1,43 @@
+@import "../variables";
+
+.circle-card{
+  display: block;
+  max-width: 350px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+
+  img{
+    border-radius: 50%;
+    border: 16px solid #fff;
+    box-shadow: 0px 0px 30px rgba(0,0,0,.16);
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 15px;
+  }
+
+  h3{
+    color: $color-tertiary;
+  }
+
+  &:hover,
+  &:focus{
+    text-decoration: none;
+
+    img{
+      border-color: $color-quinary;
+    }
+
+    h3{
+      color: $color-quinary !important;
+    }
+  }
+}
+
+.wp-block-cover:not(.is-light){
+  .circle-card{
+    h3{
+      color: #fff;
+    }
+  }
+}

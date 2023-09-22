@@ -1,0 +1,43 @@
+#qtip-slider {
+  position: relative;
+  padding-top: 20px;
+}
+#qtip-slider .swiper-slide {
+  height: auto;
+  padding: 26px;
+}
+#qtip-slider .qtip-slide {
+  padding: 15px;
+  background-color: #fff;
+  box-shadow: 0px 3px 20px rgba(0, 0, 0, 0.16);
+  border-radius: 10px;
+}
+#qtip-slider .qtip-slide_image {
+  margin-left: auto;
+  margin-right: auto;
+}
+#qtip-slider .qtip-slide_content {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 15px;
+}
+
+.qtip-slider-pager.swiper-pagination-bullets {
+  top: 0px;
+  bottom: auto;
+  text-align: center;
+}
+.qtip-slider-pager.swiper-pagination-bullets .swiper-pagination-bullet {
+  height: 16px;
+  width: 16px;
+  background-color: #838383;
+  opacity: 1;
+  transition: all 0.2s ease;
+}
+.qtip-slider-pager.swiper-pagination-bullets .swiper-pagination-bullet-active {
+  opacity: 1;
+  background-color: #E67300;
+}

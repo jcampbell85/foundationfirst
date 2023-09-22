@@ -1,0 +1,19 @@
+.spotlight-social {
+  display: flex;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+.spotlight-social a {
+  margin: 5px;
+}
+.spotlight-social a .social-icon {
+  height: 40px;
+  width: 40px;
+  fill: #E67300;
+}
+.spotlight-social a:hover {
+  text-decoration: none;
+}
+.spotlight-social a:hover .social-icon {
+  fill: #99CA3C;
+}
