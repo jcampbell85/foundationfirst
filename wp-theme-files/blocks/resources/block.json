@@ -1,0 +1,19 @@
+{
+  "name": "ffv/resources",
+  "title": "Resources",
+  "description": "Add a table of resource links.",
+  "style": "file:./style.css",
+  "script": "resources-script",
+  "category": "childressagency",
+  "icon": "sos",
+  "apiVersion": 2,
+  "version": "1.0.0",
+  "keywords": [],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "render.php"
+  },
+  "styles": [],
+  "supports": {},
+  "attributes": {}
+}

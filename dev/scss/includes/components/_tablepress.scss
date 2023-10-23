@@ -1,0 +1,50 @@
+$dropdown-svg: '<svg id="select-open-plus" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.765 19.765"><path d="M26.267,15.7a9.882,9.882,0,1,1-6.988-2.894A9.882,9.882,0,0,1,26.267,15.7Zm1.823,6.988a8.811,8.811,0,1,0-2.581,6.23,8.811,8.811,0,0,0,2.581-6.23" transform="translate(-9.396 -12.81)"/><path id="Path_3" data-name="Path 3" d="M144.237,142h0a.833.833,0,0,1,.831.83V146.8h3.964a.833.833,0,0,1,.83.831h0a.833.833,0,0,1-.83.83h-3.964v3.967a.833.833,0,0,1-.831.831h0a.833.833,0,0,1-.831-.831v-3.967H139.44a.833.833,0,0,1-.83-.831h0a.833.833,0,0,1,.83-.831h3.966V142.83a.833.833,0,0,1,.831-.83" transform="translate(-134.354 -137.744)" fill-rule="evenodd"/></svg>';
+$filter-close-svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 27.952 27.952"><g id="filter-remove" transform="translate(16.39 -15.702) rotate(45)"><path d="M26.267,15.7a9.882,9.882,0,1,1-6.988-2.894A9.882,9.882,0,0,1,26.267,15.7Zm1.823,6.988a8.811,8.811,0,1,0-2.581,6.23,8.811,8.811,0,0,0,2.581-6.23"/><path d="M144.237,142h0a.833.833,0,0,1,.831.83V146.8h3.964a.833.833,0,0,1,.83.831h0a.833.833,0,0,1-.83.83h-3.964v3.967a.833.833,0,0,1-.831.831h0a.833.833,0,0,1-.831-.831v-3.967H139.44a.833.833,0,0,1-.83-.831h0a.833.833,0,0,1,.83-.831h3.966V142.83a.833.833,0,0,1,.831-.83" transform="translate(-124.957 -124.935)" fill-rule="evenodd"/></g></svg>';
+
+.dataTables_wrapper{
+  .column-filter-widgets{
+    margin-bottom: 60px;
+  }
+
+  .column-filter-widget{
+    select{
+      background-color: #F5F4F4;
+      color: #000;
+      border: none;
+      border-radius: 36px;
+      padding: 14px 32px;
+      box-shadow: 0px 3px 6px rgba(0,0,0,.16);
+      font-family: $font-family-alt;
+      font-weight: $font-weight-bold;
+      background-image: url(svg-encode($dropdown-svg));
+      background-size: 16px;
+      background-repeat: no-repeat;
+      background-position: 93% 50%;
+      appearance: none;
+
+      &::placeholder{
+        color: #000;
+        font-family: $font-family-alt;
+        font-weight: $font-weight-bold;
+      }
+
+      &:focus-visible{
+        outline: 0;
+      }
+    }
+
+    .filter-term{
+      border: 1px solid #707070;
+      border-radius: 36px;
+      padding: 7px 32px;
+      margin: 15px 0px;
+      font-family: $font-family-alt;
+      font-weight: $font-weight-bold;
+      background-image: url(svg-encode($filter-close-svg));
+      background-size: 22px;
+      background-repeat: no-repeat;
+      background-position: 93% 50%;
+      color: #707070;
+    }
+  }
+}

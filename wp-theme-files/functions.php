@@ -109,6 +109,14 @@ function enqueue_scripts(){
     true
   );
 
+  wp_register_script(
+    'resources-script',
+    get_stylesheet_directory_uri() . '/blocks/resources/script.js',
+    array('jquery', $handle),
+    THEME_VERSION,
+    true
+  );
+
   wp_enqueue_script('bootstrap-scripts');
   wp_enqueue_script($handle);
 }
@@ -159,7 +167,15 @@ function enqueue_block_editor_scripts(){
     THEME_VERSION,
     true
   );
-  
+
+  wp_register_script(
+    'resources-script',
+    get_stylesheet_directory_uri() . '/blocks/resources/script.js',
+    array('jquery', $handle),
+    THEME_VERSION,
+    true
+  );
+    
   wp_enqueue_script('bootstrap-scripts');
   wp_enqueue_script($handle);
 }
@@ -289,6 +305,20 @@ function register_post_types(){
       )
     )
   );
+
+  cpts\create_post_type(
+    'resource',
+    esc_html__('Resources', 'ffv'),
+    esc_html__('Resources', 'ffv'),
+    'dashicons-sos',
+    array(
+      'supports' => array(
+        'title',
+        'custom-fields',
+        'revisions'
+      )
+    )
+  );
 }
 
 /**
@@ -315,6 +345,27 @@ function register_taxonomies(){
     esc_html__('Staff Categories', 'ffv'),
     esc_html__('Staff Category', 'ffv'),
     'staff'
+  );
+
+  cpts\create_taxonomy(
+    'resource_area',
+    esc_html__('Areas', 'ffv'),
+    esc_html__('Area', 'ffv'),
+    'resource'
+  );
+
+  cpts\create_taxonomy(
+    'resource_audience',
+    esc_html__('Audiences', 'ffv'),
+    esc_html__('Audience', 'ffv'),
+    'resource'
+  );
+
+  cpts\create_taxonomy(
+    'resource_category',
+    esc_html__('Categories', 'ffv'),
+    esc_html__('Category', 'ffv'),
+    'resource'
   );
 }
 
