@@ -32,6 +32,15 @@
             <?php endif; ?>
           </a>
 
+          <?php
+            $header_logo_2_link = get_field('header_logo_2_link', 'option');
+            $header_logo_2 = get_field('header_logo_2', 'option');
+            if($header_logo_2): ?>
+              <a href="<?php echo esc_url($header_logo_2_link['url']); ?>" class="header-logo-2">
+                <img src="<?php echo esc_url($header_logo_2['url']); ?>" alt="<?php echo esc_attr($header_logo_2['alt']); ?>" />
+              </a>
+          <?php endif; ?>
+
           <div class="header-quick-links">
             <?php get_template_part('partials/content', 'header_quick_links'); ?>
           </div>  
@@ -41,7 +50,7 @@
 
     <div class="navbar-bottom">
       <div class="container-fluid">
-        <nav class="navbar navbar-expand-lg">
+        <nav class="navbar navbar-expand-xl">
           <button type="button"
               class="navbar-toggler collapsed"
               data-bs-toggle="collapse"
