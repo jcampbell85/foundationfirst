@@ -2,11 +2,15 @@
 use function FFV\create_staff_card;
 
 $cards_layout = get_field('staff_cards_layout');
+$cards_style = get_field('staff_cards_style');
+if(!$cards_style){
+  $cards_style = 'horizontal';
+}
 if($cards_layout == 'single-staff-card'){
   $staff_id = get_field('staff_card');
 
   if($staff_id){
-    create_staff_card($staff_id);
+    create_staff_card($staff_id, $cards_style);
   }
 }
 else if($cards_layout == 'staff-cards-category'){
@@ -32,9 +36,16 @@ else if($cards_layout == 'staff-cards-category'){
         $staff_id = get_the_id();
 
         if($staff_id){
-          echo '<div class="col-md-6"><div class="p-3">';
-            create_staff_card($staff_id);
-          echo '</div></div>';
+          if($cards_style == 'horizontal'){
+            echo '<div class="col-md-6"><div class="p-3">';
+              create_staff_card($staff_id, $cards_style);
+            echo '</div></div>';
+          }
+          elseif($cards_style == 'vertical'){
+            echo '<div class="col-md-6 col-lg-4"><div class="p-3">';
+              create_staff_card($staff_id, $cards_style);
+            echo '</div></div>';
+          }
         }
       }
     echo '</div>';

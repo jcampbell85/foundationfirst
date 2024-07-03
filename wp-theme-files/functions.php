@@ -229,6 +229,7 @@ function theme_setup(){
   add_theme_support('post-thumbnails');
   //add_image_size( string $name, int $width, int $height, bool|array $crop = false )
   add_image_size('circle-card', 315, 315, true);
+  add_image_size('staff-card', 500, 500, true);
 
   add_theme_support(
     'html5',
@@ -442,7 +443,7 @@ function add_svg_sprite_to_editor(){
   get_template_part('partials/sprites.svg');
 }
 
-function create_staff_card($staff_id){
+function create_staff_card($staff_id, $style){
   $args['staff_card_name'] = get_the_title($staff_id);
 
   $staff_card_title = get_field('staff_title', $staff_id);
@@ -453,6 +454,16 @@ function create_staff_card($staff_id){
 
   $staff_card_email = get_field('staff_email', $staff_id);
   $args['staff_card_email'] = ($staff_card_email) ? $staff_card_email : '';
+
+  $args['staff_card_style'] = $style;
+
+  $staff_image = get_field('staff_image', $staff_id);
+  if(!$staff_image){
+    $staff_image = get_field('staff_default_image', 'option');
+  }
+
+  $args['staff_card_image_url'] = $staff_image['sizes']['staff-card'];
+  $args['staff_card_image_alt'] = $staff_image['alt'];
 
   get_template_part('partials/content', 'staff_card', $args);
 }

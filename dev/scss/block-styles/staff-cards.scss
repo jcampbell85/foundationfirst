@@ -7,6 +7,33 @@
   padding: 24px 15px;
   width: 100%;
 
+  &.staff-card_horizontal{
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    align-items: center;
+
+    img{
+      max-width: 125px;
+    }
+  }
+
+  &.staff-card_vertical{
+    max-width: 500px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    img{
+      margin-bottom: 15px;
+    }
+  }
+
+  img{
+    border-radius: 10px;
+  }
+
   &_name{
     margin-bottom: 5px;
     color: #000;
