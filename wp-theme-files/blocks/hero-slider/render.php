@@ -11,8 +11,14 @@
             $slide_speed = get_sub_field('hero_slide_speed');
             if(!$slide_speed){ $slide_speed = 3; }
             $slide_speed = $slide_speed * 1000;
+
+            $overlay_class = '';
+            $overlay_color = get_sub_field('hero_slide_overlay_color');
+            if($overlay_color == 'green'){
+              $overlay_class = ' green-overlay';
+            }
           ?>
-          <div class="swiper-slide" 
+          <div class="swiper-slide<?php echo esc_attr($overlay_class); ?>" 
               data-swiper-autoplay="<?php echo esc_attr($slide_speed); ?>" 
               style="background-image:url(<?php echo esc_url($hero_image['url']); ?>);">
             <div class="row">

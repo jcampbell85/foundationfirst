@@ -11,6 +11,11 @@
     &:after{
       @extend %gradient-blue-transparent-blue;
     }
+
+    &.green-overlay:after{
+      background: rgb(153,202,60);
+      background: linear-gradient(90deg, rgba(153,202,60,1) 36%, rgba(153,202,60,0) 100%);
+    }
   }
 }
 

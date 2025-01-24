@@ -32,6 +32,11 @@
   background-position: right center;
   height: auto;
 }
+#hero-slider .swiper-slide.green-overlay:after {
+  background: rgb(153, 202, 60);
+  background: linear-gradient(90deg, rgb(153, 202, 60) 36%, rgba(153, 202, 60, 0) 100%);
+}
+
 .hero-slide-content {
   padding: 125px 15px 125px 15px;
   color: #fff;
