@@ -20,3 +20,18 @@
     background-color: $color-secondary;
   }
 }
+
+#hero-slider{
+  .swiper-slide.green-overlay{
+    .btn-main{
+      background-color: $color-tertiary;
+      color: #fff;
+
+      &:hover,
+      &:focus{
+        background-color: #fff;
+        color: #000;
+      }
+    }
+  }
+}
