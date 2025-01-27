@@ -83,7 +83,7 @@
               </div>
             </div>
             <div class="col-md-4 order-md-1 text-center text-md-start">
-              <p>@<?php echo date('Y'); ?> <?php echo esc_html(bloginfo('name')); ?></p>
+              <p>&copy;<?php echo date('Y'); ?> <?php echo esc_html(bloginfo('name')); ?></p>
               <?php the_field('extra_footer_links', 'option'); ?>
             </div>
             <div class="col-md-4 order-md-2 text-center">
