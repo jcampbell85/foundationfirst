@@ -38,14 +38,38 @@
   color: #707070 !important;
   margin-bottom: 15px;
 }
+
+.staff-card_bio{
+  border: none;
+  background-color: transparent;
+  height: 36px;
+  width: 54px;
+  margin-right: 10px;
+}
+.staff-card_bio .staff-card_bio-icon{
+  height: 32px;
+  width: 32px;
+  fill: var(--wp--preset--color--tertiary);
+}
 .staff-card_email .staff-card_email-icon {
   height: 30px;
   width: 30px;
   fill: #11689B;
 }
-.staff-card_email:hover, .staff-card_email:focus {
+.staff-card_email:hover, 
+.staff-card_email:focus,
+.staff-card_bio:hover,
+.staff-card_bio:focus {
   text-decoration: none;
 }
-.staff-card_email:hover .staff-card_email-icon, .staff-card_email:focus .staff-card_email-icon {
+.staff-card_email:hover .staff-card_email-icon, 
+.staff-card_email:focus .staff-card_email-icon,
+.staff-card_bio:hover .staff-card_bio-icon,
+.staff-card_bio:focus .staff-card_bio-icon {
   fill: #538000;
+}
+
+#staff-modal-image{
+  border-radius: 10px;
+  margin-bottom: 10px;
 }

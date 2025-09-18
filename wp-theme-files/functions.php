@@ -16,7 +16,7 @@ switch(wp_get_environment_type()){
   case 'production':
   default:
     //hide acf Custom Fields menu item
-    add_filter('acf/settings/show_admin', '__return_false');
+    //add_filter('acf/settings/show_admin', '__return_false');
 }
 
 function show_template() {
@@ -108,10 +108,10 @@ function enqueue_scripts(){
     THEME_VERSION,
     true
   );
-
+  
   wp_register_script(
-    'resources-script',
-    get_stylesheet_directory_uri() . '/blocks/resources/script.js',
+    'staff-script',
+    get_stylesheet_directory_uri() . '/blocks/staff-cards/script.js',
     array('jquery', $handle),
     THEME_VERSION,
     true
@@ -171,6 +171,14 @@ function enqueue_block_editor_scripts(){
   wp_register_script(
     'resources-script',
     get_stylesheet_directory_uri() . '/blocks/resources/script.js',
+    array('jquery', $handle),
+    THEME_VERSION,
+    true
+  );
+  
+  wp_register_script(
+    'staff-script',
+    get_stylesheet_directory_uri() . '/blocks/staff-cards/script.js',
     array('jquery', $handle),
     THEME_VERSION,
     true
@@ -316,7 +324,9 @@ function register_post_types(){
       'supports' => array(
         'title',
         'custom-fields',
-        'revisions'
+        'revisions',
+        'thumbnail',
+        'editor'
       )
     )
   );
@@ -348,12 +358,12 @@ function register_taxonomies(){
     'staff'
   );
 
-  cpts\create_taxonomy(
-    'resource_area',
-    esc_html__('Areas', 'ffv'),
-    esc_html__('Area', 'ffv'),
-    'resource'
-  );
+  // cpts\create_taxonomy(
+  //   'resource_area',
+  //   esc_html__('Areas', 'ffv'),
+  //   esc_html__('Area', 'ffv'),
+  //   'resource'
+  // );
 
   cpts\create_taxonomy(
     'resource_audience',
@@ -465,5 +475,26 @@ function create_staff_card($staff_id, $style){
   $args['staff_card_image_url'] = $staff_image['sizes']['staff-card'];
   $args['staff_card_image_alt'] = $staff_image['alt'];
 
+  $staff_card_bio = get_field('staff_bio', $staff_id);
+  $args['staff_card_bio'] = ($staff_card_bio) ? $staff_card_bio : '';
+
   get_template_part('partials/content', 'staff_card', $args);
 }
+
+/**
+ * Add theme colors to acf color picker
+ */
+add_action('acf/input/admin_footer', __NAMESPACE__ . '\add_acf_color_palette');
+function add_acf_color_palette(){ ?>
+  <script>
+    (function($){
+      acf.add_filter('color_picker_args', function($args, $field){
+        const $settings = wp.data.select('core/editor').getEditorSettings();
+        let $colors = $settings.colors.map(x => x.color);
+
+        $args.palettes = $colors;
+        return $args;
+      });
+    })(jQuery);
+  </script>
+<?php }

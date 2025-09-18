@@ -1,9 +1,9 @@
 {
   "name": "ffv/resources",
   "title": "Resources",
-  "description": "Add a table of resource links.",
+  "description": "Add a row of resource links.",
   "style": "file:./style.css",
-  "script": "resources-script",
+  "script": "",
   "category": "childressagency",
   "icon": "sos",
   "apiVersion": 2,

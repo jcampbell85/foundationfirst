@@ -1,0 +1,23 @@
+ul.table-of-contents{
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 40px;
+
+  & li{
+    display: inline-block;
+
+    & a{
+      font-weight: normal;
+    }
+  }
+
+  & li:after{
+    content: "|";
+    margin-left: 8px;
+    margin-right: 8px;
+  }
+
+  & li:last-child:after{
+    content: "";
+  }
+}

@@ -3,7 +3,7 @@
   "title": "Staff Cards",
   "description": "Display a single or category of staff cards.",
   "style": "file:./style.css",
-  "script": "",
+  "script": "staff-script",
   "category": "childressagency",
   "icon": "block-default",
   "apiVersion": 2,
