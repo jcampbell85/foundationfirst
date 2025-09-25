@@ -1,0 +1,18 @@
+{
+  "name": "ffv/tab-list",
+  "title": "Tab List",
+  "description": "The list of tabs to go along with the tab group block.",
+  "style": "file:./style.css",
+  "script": "",
+  "category": "childressagency", 
+  "icon": "block-default",
+  "apiVersion": 2,
+  "version": "1.0.0",
+  "keywords": [],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "render.php"
+  },
+  "supports": [],
+  "attributes": {}
+}

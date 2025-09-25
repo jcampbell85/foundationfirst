@@ -1,0 +1,7 @@
+.acf-block-preview.wp-block-cmh-tab-pane .tab-pane {
+  opacity: 1 !important;
+}
+
+.tab-group .tab-pane.timeline-tabs .tabbed-content_panel{
+  border: none;
+}

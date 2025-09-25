@@ -1,0 +1,49 @@
+.timeline-tabs .tabbed-content_tabs {
+  margin-bottom: 25px;
+}
+.timeline-tabs .tabbed-content_tabs.nav-pills .nav-item {
+  box-shadow: 1px 0px 0px 0px rgb(131, 131, 131);
+}
+.timeline-tabs .tabbed-content_tabs.nav-pills .nav-item:last-child {
+  box-shadow: none;
+}
+.timeline-tabs .tabbed-content_tabs.nav-pills .nav-link {
+  background-color: transparent;
+  color: #838383;
+  font-family: "fot-tsukubrdgothic-std", "Courier New", serif;
+  font-size: 1.5556rem;
+  font-weight: 700;
+  border-radius: 0;
+}
+.timeline-tabs .tabbed-content_tabs.nav-pills .nav-link:hover, .timeline-tabs .tabbed-content_tabs.nav-pills .nav-link:focus, .timeline-tabs .tabbed-content_tabs.nav-pills .nav-link.active {
+  color: #11689B;
+}
+
+.timeline-tabs.image-tabs .nav{
+  flex-wrap: nowrap;
+}
+.timeline-tabs.image-tabs .tabbed-content_tabs.nav-pills .nav-item{
+  box-shadow: none;
+}
+.timeline-tabs.image-tabs .tabbed-content_tabs.nav-pills .nav-link{
+  padding-left: 5px;
+  padding-right: 5px;
+  margin-top: 0px;
+  transition: all .2s ease;
+}
+
+@media (max-width: 575px){
+  .timeline-tabs.image-tabs .nav{
+    flex-wrap: wrap;
+  }
+  .timeline-tabs.image-tabs .tab-list-image{
+    max-width: 150px;
+  }
+}
+
+@media (min-width: 576px){
+  .timeline-tabs.image-tabs .tabbed-content_tabs.nav-pills .nav-link.active,
+  .timeline-tabs.image-tabs .tabbed-content_tabs.nav-pills .nav-link:hover{
+    margin-top: 20px;
+  }
+}

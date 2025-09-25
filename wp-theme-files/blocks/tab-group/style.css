@@ -1,0 +1,14 @@
+.tab-group > .acf-innerblocks-container:not(.block-editor-block-list__layout) .tab-pane {
+  display: none;
+}
+.tab-group > .acf-innerblocks-container:not(.block-editor-block-list__layout) .tab-pane.active {
+  display: block;
+}
+
+.tab-group.content-border{
+  border: 6px solid #ccc;
+  border-radius: 24px;
+  overflow: hidden;
+  padding-top: 80px;
+  margin-top: -115px;
+}

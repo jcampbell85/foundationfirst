@@ -1,0 +1,20 @@
+{
+  "name": "ffv/tab-pane",
+  "title": "Tab Pane",
+  "description": "A single tab pane to go in the tab group block.",
+  "style": "file:./style.css",
+  "script": "",
+  "category": "childressagency",
+  "icon": "block-default",
+  "apiVersion": 2,
+  "version": "1.0.0",
+  "keywords": [],
+  "parent": ["ffv/tab-group"],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "render.php"
+  },
+  "styles": [],
+  "supports": [],
+  "attributes": {}
+}
