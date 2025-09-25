@@ -84,10 +84,11 @@
             </div>
             <div class="col-md-4 order-md-1 text-center text-md-start">
               <p>&copy;<?php echo date('Y'); ?> <?php echo esc_html(bloginfo('name')); ?></p>
-              <?php the_field('extra_footer_links', 'option'); ?>
+              <?php echo apply_filters('the_content', get_field('extra_footer_links', 'option')); ?>
             </div>
             <div class="col-md-4 order-md-2 text-center">
-              <p>website created by <a href="https://childressagency.com" target="_blank">Childress Agency</a></p>
+              <p style="margin-bottom:10px;">website powered by <a href="https://staffordtechnologies.net" target="_blank">Stafford Technologies</a></p>
+				      <p><a href="/privacy-policy" target="_blank"><?php echo esc_html__('Privacy Policy', 'ffv'); ?></a>&nbsp;|&nbsp;<a href="/terms-of-service" target="_blank"><?php echo esc_html__('Terms of Service', 'ffv'); ?></a>&nbsp;|&nbsp;<a href="/cookie-policy" target="_blank"><?php echo esc_html__('Cookie Policy', 'ffv'); ?></a>&nbsp;|&nbsp;<a href="/disclaimer" target="_blank"><?php echo esc_html__('Disclaimer', 'ffv'); ?></a></p>
             </div>
           </div>
         </div>
