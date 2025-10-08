@@ -32,6 +32,30 @@
   transition: all .2s ease;
 }
 
+.timeline-tabs.card-tabs .tabbed-content_tabs.nav-pills{
+  justify-content: center;
+}
+.timeline-tabs.card-tabs .tabbed-content_tabs.nav-pills .nav-item{
+  box-shadow: none;
+  margin-right: 15px;
+  margin-bottom: 15px;
+}
+.timeline-tabs.card-tabs .tabbed-content_tabs.nav-pills .nav-link{
+  width: 240px;
+  background-color: #d2e2e7;
+  padding: 25px 15px;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  height: 100%;
+
+  & .tab-sub-text{
+    font-size: 16px;
+    display: block;
+  }
+}
+
 @media (max-width: 575px){
   .timeline-tabs.image-tabs .nav{
     flex-wrap: wrap;
